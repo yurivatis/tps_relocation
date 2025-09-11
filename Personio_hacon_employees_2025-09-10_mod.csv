@@ -1,8 +1,9 @@
-Franziska;Dolak;CH - Wallisellen;HAFAS;HAF CPO PA Clients;;;0
+﻿Vorname (bürgerlich);Nachname (bürgerlich);Standort;Abteilung;Team;Position;;
+Franziska;Dolak;CH - Wallisellen;HAFAS;HAF CPO PA Clients;Product Portfolio Manager;;0
 Abbas;Mohammed Murrey;DE - Berlin;TPS;TPS Tech1 R&D-Plan Dev3;C++ Entwickler;;0
 Ashkan;Tamizkar;DE - Berlin;HAFAS;HAF CCO CA Sapphire;Projektleiter;;0
 Birgit;Mertens;DE - Berlin;TPS;TPS Tech1 R&D-Plan Dev1;C++ - Softwareentwicklerin;;0
-Dennis;Schauermann;DE - Berlin;HAFAS;CEO MaaS Sales;;;0
+Dennis;Schauermann;DE - Berlin;HAFAS;CEO MaaS Sales;only IT access;;0
 Didac;Ponseti Scheffler;DE - Berlin;TPS;TPS Tech1 PM;Project Manager;;0
 Gerd;Overbeck;DE - Berlin;HAFAS;CEO MaaS;Lead New Mobility;;0
 Holger;Dehnhardt;DE - Berlin;TPS;TPS Tech1 R&D-Plan Dev1;C++ - Softwareentwickler;;0
@@ -11,8 +12,8 @@ Mervin;Triphaus;DE - Berlin;TPS;TPS Tech1 R&D-Plan Dev1;C++ - Softwareentwickler
 Philip;Korradi;DE - Berlin;HACON Functions;Management Assistance;;;0
 Sofia;Serrano;DE - Berlin;HAFAS;HAF CCO CA Diamond;Projektleiter;;0
 Steven;Ahlig;DE - Berlin;HACON Functions;Management Assistance;BU SW Strategy;;0
-Tudor;Grosu;DE - Berlin;TPS;TPS Tech1 R&D-Plan Dev3;C++ - Softwareentwickler;Trains;0
-Dennis;Horand;DE - Braunschweig;TPS;TPS Tech2 PM;Project Manager;;149
+Tudor;Grosu;DE - Berlin;TPS;TPS Tech1 R&D-Plan Dev3;C++ - Softwareentwickler;;0
+Dennis;Horand;DE - Braunschweig;TPS;TPS Tech2 PM;Project Lead TPS.trackworks;;149
 Frank;Gerken;DE - Braunschweig;HACON Management;Managing Directors;Head of the SW Business Unit Segment TPS;;148
 Julian;Nücke;DE - Braunschweig;HACON Business Administration;FinCon Controlling;Head of Hacon Finance Operations;;0
 Abdulaziz;Coskun;DE - Hannover;HAFAS;HAF CPO Design;UI/UX Designer;;0
@@ -22,7 +23,7 @@ Adrian;Warszewski;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
 Adrien;Mazzotti;DE - Hannover;HAFAS;HAF CCO CA Sapphire;HAFAS Projektleiter;;0
 Ahmad;Hamad;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Testmanager TPS;;0
 Ahmad;Khawatmi;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;Mobile Softwareentwickler iOS;;0
-Akhilesh;Awate;DE - Hannover;TPS;TPS Sales Logistics;Praktikant;;0
+Akhilesh;Awate;DE - Hannover;TPS;TPS Sales Logistics;Werkstudierender;;0
 Albert;Krüger;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Consultant & Software Engineer;;158
 Aleksandar;Adzic;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;Mobile Developer iOS;;0
 Alexander;Duensing;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Software Developer;;0
@@ -31,12 +32,12 @@ Alexander;Scharf;DE - Hannover;HAFAS;CEO MaaS Bid Management;Vertriebsassistenz 
 Alexander;Worret;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Product Owner;;0
 Alexandra;Bonk;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Projektleitung;;0
 Amelie Isabel;Dozan;DE - Hannover;HACON Functions;Marketing;Marketing Manager;;0
-Andre;Degling;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;D&P;173
+Andre;Degling;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;;173
 Andre;Goldmann;DE - Hannover;HAFAS;HAF CPO PA Salesplatform;JAVA Backend Entwickler;;0
 Andreas;Horst;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
 Andreas;Klezel;DE - Hannover;HACON Functions;IT Administration;IT Engineer;;0
 Andreas;Möhring;DE - Hannover;HAFAS;HAF CTO PA Engine;Fachl./Techn Entwicklungskoordinator;;0
-Andrey;Kondakov;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Softwareentwickler;;166
+Andrey;Kondakov;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Softwareentwickler;;0
 Andy;Bolewski;DE - Hannover;HAFAS;HAF CCO CA Emerald;Projektleiter;;0
 Angela;Fromme;DE - Hannover;HAFAS;HAF CPO QA;Teamleitung HAFAS Mobile Test;;0
 Angelique ;Korte;DE - Hannover;HACON Business Administration;Office Management;Office Managerin;;0
@@ -47,17 +48,15 @@ Anna;Holtermann;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Testmanager TPS;;119
 Anna;Jostes;DE - Hannover;TPS;TPS Tech1 R&D-Plan;Scrum Master;;163
 Anna;Koch;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Werkstudentin;;0
 Anne;Adler;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwicklerin;;0
-Anne;Kostrzewa;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;Trains;163
+Anne;Kostrzewa;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;;163
 Anne;Krösche;DE - Hannover;HACON Functions;Management Assistance;Assistenz d. Geschäftsführung;;147
 Annette Dorothea;Thurow;DE - Hannover;TPS;TPS PLM Live;Requirement Engineer;;137
-Antoine-Christophe;Zulke;DE - Hannover;TPS;TPS Tech1 PM;Projektleiter;;0
 Anton;Küker;DE - Hannover;HACON Business Administration;FinCon Controlling;Werkstudent;;0
 Anton;Magurov;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Projektleiter;;0
-Antonio Efrain;Bozzano Schwedhelm;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;RTC;106
-Anuradha;Ammanagi;DE - Hannover;TPS;TPS Tech2 R&D-Live QA;Werkstudentin;;0
+Antonio Efrain;Bozzano Schwedhelm;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;;106
 Arianna;Zanardelli;DE - Hannover;HACON Functions;IT Applications;Salesforce Application Manager;;0
 Arman Joseph;Maliwat;DE - Hannover;HAFAS;HAF CCO CA Emerald;Project Manager;;0
-Arne;Klauke;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Product Owner;Schedule;163
+Arne;Klauke;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Product Owner;;163
 Ashwathi Bheemavaram;Sureshbabu;DE - Hannover;HAFAS;HAF CCO CA Emerald;Werkstudentin;;0
 Axel;Bartsch;DE - Hannover;HACON Management;HACON Management;CDO;;0
 Aylin;Yilmaz;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Testmanager;;0
@@ -71,35 +70,35 @@ Berkehan;Ünal;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Werkstudent;;0
 Bernd;Lüttge;DE - Hannover;TPS;TPS Tech1 SMiP;Business Analyst;;120
 Bernd;Ziegenmeyer;DE - Hannover;TPS;TPS Tech1 SMiP;Team Lead Tech 1 SMIP + Sales Manager;;159
 Bernhard;Reitz;DE - Hannover;HACON Functions;IT;Project and Process Management;;0
-Bettina;Hachmeister;DE - Hannover;HACON Functions;P&O;P&O Expert labour relations, collective agreements and executives;;0
 Bhagwan;Dass;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Test Engineer;;104
 Bhagyashree;Shelar;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Testmanager TPS;;171
 Birivan;Arslan;DE - Hannover;TPS;TPS Excellence;Quality Manager;;103
-Björn;Fitjer;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;C++ Developer;Ordering;172
+Björn;Fitjer;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;C++ Developer;;172
 Björn;Lübeck;DE - Hannover;TPS;TPS Bid Documentation;Techn. Redakteur;;154
 Björn;Spier;DE - Hannover;HACON Functions;Marketing;Marketing Manager;;0
-Britta;Kersten;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Softwareentwickler;RTCSIM;111
-Cem;Dogan;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;C++ Developer;Infra;171
+Britta;Kersten;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Softwareentwickler;;111
+Cem;Dogan;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;C++ Developer;;171
+Christian;Lüders;DE - Hannover;TPS;TPS Tech2 SMiP;System Manager;;
 Christina;Grosser;DE - Hannover;HAFAS;HAF CPO PA Salesplatform;Delivery Managerin;;0
 Christof;Wolke;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Softwareentwickler;;0
 Christoph;Fuest;DE - Hannover;HAFAS;HAF CTO PA Engine;C/C++ software developer;;0
 Christopher;Willmann;DE - Hannover;TPS;TPS Tech1 TPSI;Redakteur;;0
 Claudia;Kempka;DE - Hannover;HAFAS;HAF CCO CA Ruby;Projektleiterin;;0
 Claudia;Staudt;DE - Hannover;HACON Functions;Marketing;Event Manager;;0
+Clemens;Rieck;DE - Hannover;HAFAS;HAF CTO H&O;Head of Operations;;
 Clement;Crochemore;DE - Hannover;TPS;TPS Tech1 TPSI;Projektleiter;;0
 Constantin-Carino;Zühlke;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
-Corinna;Behrens;DE - Hannover;HAFAS;HAF CPO Design;UI/UX Designer;;0
 Cornelia;Heidmann;DE - Hannover;TPS;TPS Bid;Bid Manager;;135
 Daniel;Busse;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Softwareentwickler;;176
 Daniel;Künne;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
-Daniel;Morbach;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;RTC;106
+Daniel;Morbach;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;;106
 Daniel;Schlenger;DE - Hannover;HAFAS;HAF CPO PA Clients WebApp;Web Application Developer;;0
 Daniel;Schröder;DE - Hannover;HACON Management;HAFAS Management;Prokurist;;0
 Darius;Alter;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
-David;Borns;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Teamlead Softwareentwicklung TPS.integrate;;0
+David;Borns;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Teamlead TPS.integrate Implementation;;0
 David;Leonhardt;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Software Developer;;0
-David;Lichti;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;Softwareentwickler;Infra;172
-David Matthew;Brown;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;Schedule;171
+David;Lichti;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;Softwareentwickler;;172
+David Matthew;Brown;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;;171
 Denise;Ziolkowski;DE - Hannover;HACON Functions;P&O;HR-Generalistin;;0
 Detijon;Lushaj;DE - Hannover;HAFAS;HAF CPO PA Salesplatform;Werkstudent;;0
 Detlev;Oelker;DE - Hannover;HAFAS;HAF CCO CA Emerald;Projektleiter;;0
@@ -122,7 +121,7 @@ Eike;Wacker;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
 Elmar;Kirchner;DE - Hannover;HAFAS;HAF CPO Design;UI Designer ;;0
 Elzbieta;Grabar;DE - Hannover;TPS;TPS Tech1 CustomerCare;Projektleiterin;;0
 Emre;Siranli;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;iOS Developer;;0
-Erik;Vogel;DE - Hannover;TPS;TPS Sales Logistics;Praktikant;;0
+Erik;Vogel;DE - Hannover;TPS;TPS Sales Logistics;Werkstudierender;;0
 Esra;Özkan;DE - Hannover;TPS;TPS Excellence;Quality Managerin;;101
 Esther-Magdalena;Müller;DE - Hannover;TPS;TPS Bid Documentation;Techn. Redakteurin;;154
 Eva;Theis;DE - Hannover;TPS;TPS Tech1 TPSI;Consultant;;0
@@ -135,13 +134,13 @@ Felix;Bordtheiser;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;Mobile Developer iO
 Felix;Büschleb;DE - Hannover;HAFAS;HAF CPO PA Salesplatform;Softwareentwickler;;0
 Felix;Gelpke;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickler;;0
 Felix;Hildebrandt;DE - Hannover;TPS;TPS Sales Logistics;Consultant;;0
-Felix;Meyer;DE - Hannover;TPS;TPS Tech2 R&D-Live;Product Owner R&D TPS.Live;RISE;105
+Felix;Meyer;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Product Owner R&D TPS.Live;;105
 Finja;Krinke;DE - Hannover;HAFAS;HAF CPO Design;UI/UX Designer;;0
 Finn;Rohde;DE - Hannover;TPS;TPS PLM Plan;TL  Product Lifecycle Manangement;;144
 Florian;Arnold;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Software Developer;;0
 Florian;Klar;DE - Hannover;HACON Business Administration;Facility Management;;;0
-Florian;Oppermann;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Product Owner;RTCSIM;113
-Frank;Frobese;DE - Hannover;TPS;TPS Excellence;;;101
+Florian;Oppermann;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Product Owner;;113
+Frank;Frobese;DE - Hannover;TPS;TPS Excellence;Mitarbeiter Qualitätsmanagement;;101
 Frank;Geveke;DE - Hannover;HAFAS;HAF CTO PA Engine;C/C++ software developer;;0
 Frank;Martini;DE - Hannover;TPS;TPS Tech1 TPSI;Product Owner;;0
 Frank;Zisko;DE - Hannover;HACON Functions;Information Security;Information Security Officer;;0
@@ -153,7 +152,7 @@ Funda;Akpulat;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Testerin;;0
 Gabi;Hecke;DE - Hannover;HAFAS;HAF CPO PA Clients WebApp;Web Application Developer;;0
 Gerda Maria;Schurer;DE - Hannover;HACON Business Administration;Office Management;Office Management;;0
 Ghaith;Khawatmi;DE - Hannover;HAFAS;HAF CPO QA;Werkstudent;;0
-Gunnar;Akermark;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;Software Developer;Platform;109
+Gunnar;Akermark;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;Software Developer;;166
 Guntram;Hueske;DE - Hannover;HAFAS;HAF CTO PA Engine Tarif;C++ Developer;;0
 Hagen;Freiburger;DE - Hannover;HAFAS;HAF CCO Service Management;HAFAS Service Agent;;0
 Hai Vu;Dang;DE - Hannover;HAFAS;HAF CPO QA;Softwaretester;;0
@@ -161,6 +160,7 @@ Halil-Ibrahim;Aydin;DE - Hannover;HAFAS;HAF CTO PA Engine;C++ Entwickler;;0
 Hans-Jürgen;Freisinger;DE - Hannover;HAFAS;HAF CCO CA Ruby;Projektleiter;;0
 Hansjörg;Littmann;DE - Hannover;HACON Business Administration;Facility Management;Team Lead;;0
 Hartmut;Wiechens;DE - Hannover;TPS;TPS PLM TRW;Consultant & Software Engineer;;158
+Heidi;Petrich;DE - Hannover;HAFAS;HAF CPO QA;Softwaretesterin;;
 Heike;Twele;DE - Hannover;HAFAS;HAF CCO CA Diamond;Projektleiterin;;0
 Hendrik;Lehmann;DE - Hannover;HAFAS;HAF CTO PA Engine Tarif;Team Lead + C++ Developer;;0
 Hendrik;Schmidt;DE - Hannover;HAFAS;HAF CCO CA Emerald;Projektleiter;;0
@@ -168,15 +168,16 @@ Henrik;Zölzer;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Projektleiter;;0
 Henrike;Brauer;DE - Hannover;HACON Business Administration;FinCon Controlling;Mitarbeiterin kaufmännische Einkaufsabwicklung;;0
 Henrike;Grein;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Test Engineer;;171
 Hermann;Vogt;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
-Hernan Rafael;Perrone;DE - Hannover;TPS;TPS Excellence;Softwarearchitekt;;105
+Hernan Rafael;Perrone;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Team Lead Software Development TPS.live;;105
 Hesamedin;Najafipour;DE - Hannover;TPS;TPS PLM Live;Business Analyst;;137
 Heshan;Perera;DE - Hannover;TPS;TPS Tech1 SMiP;Business Analyst;;161
 Holger;Schneider;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickler;;0
 Holger;Spaethe;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickler;;0
-Holger;Wiese;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Softwareentwickler;Platform;108
+Holger;Wiese;DE - Hannover;TPS;TPS Tech2 R&D-Live;Softwareentwickler;;108
 Ibne;Sayad;DE - Hannover;HAFAS;HAF CPO QA;Werkstudent;;0
-Igor;Baydakov;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Softwareentwickler;RTCSIM;113
+Igor;Baydakov;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Softwareentwickler;;113
 Igor;Selivanov;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;C++ Developer;;0
+Ikram Ben;Daamer;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Projektleiterin ;;
 Imke;Holtz;DE - Hannover;HAFAS;HAFAS Management;CCO;;0
 Imke;Schreeck;DE - Hannover;HAFAS;HAF CCO CA Ruby;Projektleiterin;;0
 Ingo;Kitzmann;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickler;;0
@@ -186,7 +187,7 @@ Inken;Richthofen;DE - Hannover;HACON Functions;P&O;P&O Expert Compensation & Ben
 Ira;Kataria;DE - Hannover;HAFAS;HAF CCO CA Diamond;Project Manager;;0
 Ira;Sieding;DE - Hannover;HACON Business Administration;FinCon Controlling;Performancecontrolling;;0
 Iryna;Berkovych;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Software Developer;;0
-Jan;Fricke;DE - Hannover;HAFAS;HAF CTO H&O;Team Lead;;0
+Jan;Fricke;DE - Hannover;HAFAS;HAF CCO;Solution Engineer;;0
 Jan;Füllemann;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Project Manager;;0
 Jan;Hein;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Team Lead;;0
 Jan Helge;Petri;DE - Hannover;HACON Functions;Marketing;Marketing Manager;;0
@@ -197,8 +198,7 @@ Jan-Hendrik;Schneider;DE - Hannover;HAFAS;HAF CPO PA Salesplatform;Java Entwickl
 Janina;Stroh;DE - Hannover;TPS;TPS Bid Documentation;Übersetzerin;;155
 Jannis;Biermann;DE - Hannover;HAFAS;HAF CPO PA Clients WebApp;Web Application Developer;;0
 Jannis;Thranitz;DE - Hannover;HAFAS;HAF CTO H&O;DevOps Engineer;;0
-Jens;Brinkmann;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Projektleiter;;0
-Jens Robin;Götz;DE - Hannover;TPS;TPS Tech1;;;145
+Jens Robin;Götz;DE - Hannover;TPS;TPS Tech1;Chief Operating Officer;;145
 Jens;Stottmann;DE - Hannover;HACON Management;Managing Directors;Head of Business Administration;;0
 Jens;Tribbensee;DE - Hannover;HAFAS;HAF CCO Service Management;Service Agent;;0
 Jens;Winter;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
@@ -206,7 +206,7 @@ Jeremias;Klein;DE - Hannover;HAFAS;HAF CCO CA Emerald;Werkstudent;;0
 Jeremy Christopher;Süther;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Test Automation Engineer;;176
 Jerome;Huy-Arnitz;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Werkstudent;;0
 Jessica;Kraft;DE - Hannover;HAFAS;HAF CPO QA;Testmanagerin HAFAS;;0
-Jessica;Rabe;DE - Hannover;TPS;TPS PLM TRW;Team Lead Product Lifecycle Manager;;133
+Jessica;Rabe;DE - Hannover;HACON Functions;EHS;Environment, Health & Safety Officer;;133
 Jessica;Rebenstorf;DE - Hannover;TPS;TPS Bid Documentation;Übersetzerin;;155
 Joachim;Scholz;DE - Hannover;HAFAS;HAF CTO PA Engine Tarif;Java Developer;;0
 Johannes;Hildebrandt;DE - Hannover;TPS;TPS Sales Logistics;Consultant;;0
@@ -231,7 +231,7 @@ Karan;Thakkar;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;iOS Entwickler;;0
 Karen;John;DE - Hannover;HAFAS;HAF CTO H&O;Service Owner;;0
 Karl;Pilawka;DE - Hannover;HACON Functions;IT Administration;IT System Administrator;;0
 Karsten;Harms;DE - Hannover;HAFAS;HAF CCO CA Emerald;Projektleiter;;0
-Karthikeyan;Balaji;DE - Hannover;TPS;TPS Sales Logistics;Praktikant;;0
+Karthikeyan;Balaji;DE - Hannover;TPS;TPS Sales Logistics;Werkstudierender;;0
 Kathrin;Wöbbecke;DE - Hannover;TPS;TPS Bid Documentation;Technische Redakteurin;;154
 Katrin;Kremeike;DE - Hannover;HAFAS;HAF CTO PA Engine;Datenmanagerin;;0
 Kavitha;Karuppana Thevar Solaimalai;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Project Manager;;0
@@ -248,16 +248,17 @@ Lana;Sommer;DE - Hannover;HACON Functions;Marketing;Marketing & Communication Ma
 Lars;Bohn;DE - Hannover;HACON Functions;IT Administration;IT System & Network Administrator;;0
 Lars;Deiterding;DE - Hannover;HACON Management;TPS Sales Logistics;Prokurist;;131
 Lars;Hamann;DE - Hannover;HAFAS;HAF CTO PA Engine;Java Entwickler;;0
-Laura;Stelzer;DE - Hannover;HACON Functions;HR;Head of Human Resources;;0
 Laurents;Schwartz;DE - Hannover;TPS;TPS Tech1 Platform, Deployment and Hosting;Team Lead;;136
 Lea-Sophie;Kumlehn;DE - Hannover;HAFAS;HAF CTO PA Engine;People Manager;;0
+Lena;Ruschenbusch;DE - Hannover;HACON Functions;P&O;Mitarbeiterin Compensation & Benefits;;
 Lennard;Rössig;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;Teamlead iOS Development;;0
 Lennart;Henze;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Softwareentwickler;;176
 Lennart;Hoffhues;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;Softwarearchitekt;;176
-Leon;Stroh;DE - Hannover;TPS;TPS Tech1 TPSI;Softwareentwickler;;0
+Leon;Stroh;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickler;;0
 Leonie;Döhrmann;DE - Hannover;HAFAS;HAF CPO Design;Werkstudentin;;0
 Leonie;Gräbner;DE - Hannover;HACON Functions;P&O;P&O Business Partner / Expert Recruiting - Employer Branding;;0
 Lilly Meret;Stoll;DE - Hannover;TPS;TPS Tech2 R&D-Live;Werkstudent;;171
+Linda;Muin;DE - Hannover;HAFAS;HAF CTO H&O;IT Operations Security Officer;;
 Linyuan;Shangguan;DE - Hannover;HACON Functions;IT Applications;Power Plattform Spezialist;;0
 Luca Felix;Warncke;DE - Hannover;HAFAS;HAF CCO CA Diamond;Werkstudent;;0
 Luca;Guest;DE - Hannover;HACON Functions;IT Administration;IT System Administrator;;0
@@ -265,15 +266,17 @@ Lucie Elke Pauline;Wagner;DE - Hannover;HAFAS;HAF CPO Design;UI/UX-Designer;;0
 Luisa-Marie;Schindel;DE - Hannover;TPS;TPS PLM;Werkstudentin;;138
 Lukas;Henschke;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;Mobile Developer iOS;;0
 Lukas;Schink;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
+Lukas;Vedder;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Werkstudent;;
 Lutz;Hahnsch;DE - Hannover;HACON Functions;IT Administration;IT System Administrator;;0
 Lutz;Höper;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Testmanager TPS;;158
 Maciej-Andreas;Bednarz;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
-Magnus;Badel;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;Softwareentwickler;Platform;109
+Madeline Julie;Heilig;DE - Hannover;HACON Functions;P&O;HR-Generalistin;;
+Magnus;Badel;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;Softwareentwickler;;166
 Magnus;Maus;DE - Hannover;HAFAS;HAF CPO;Scrum Master;;0
 Mahmoud;Hassan;DE - Hannover;HAFAS;HAF CTO PA Engine;Delivery Manager;;0
-Malek;Joumaah;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;RTC;168
+Malek;Joumaah;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;;168
 Malgorzata;Engeleit;DE - Hannover;HAFAS;HAF CPO PA Clients;Product Owner Mobile Apps;;0
-Malte;Paetow;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Teamlead R&D trackworks;Infra;149
+Malte;Paetow;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Teamlead R&D trackworks;;149
 Manuel;Trier;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Test Automation;;149
 Marc;Föll;DE - Hannover;HAFAS;HAF CTO PA Engine;Fachlicher/Technischer Entwicklungskoordinator;;0
 Marc;Tönsing;DE - Hannover;HAFAS;HAF CPO;Product Marketing Manager;;0
@@ -295,19 +298,21 @@ Markus;Moll;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;C++ Developer;;0
 Markus;Reichert;DE - Hannover;HAFAS;HAF CCO Service Management;Service Agent;;0
 Markus;Thiele;DE - Hannover;HAFAS;HAF CPO PA Clients WebApp;Web Application Developer;;0
 Marlene;Bamberg;DE - Hannover;HAFAS;HAF CCO CA Diamond;Head of Customer Area Diamond;;0
-Martin;Beßling;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;RTC;111
+Martin;Beßling;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;;111
 Martin;Claassen;DE - Hannover;TPS;TPS Tech1 TPSI;Projektleiter;;0
 Martin;Reinfelder;DE - Hannover;TPS;TPS Tech1 TPSI;Projektleiter;;0
-Marvin;Persing;DE - Hannover;HACON Business Administration;FinCon;;;0
-Marvin;Seelemeyer;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;RTC;106
+Marvin;Persing;DE - Hannover;HACON Business Administration;FinCon;Head of FP&A;;0
+Marvin;Seelemeyer;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;;106
 Maryna;Berkovych;DE - Hannover;HAFAS;HAF CPO QA;Softwaretesterin;;0
 Masud;Hamidi;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
 Mathias;Brauner;DE - Hannover;HAFAS;HAF CCO CA Ruby;Projektleiter;;0
+Matthias;Bock;DE - Hannover;HAFAS;HAF CCO CA Ruby;Head of Customer Area Ruby;;
 Matthias;Butz;DE - Hannover;TPS;TPS Tech1 R&D-Plan;Teamlead R&D TPS.plan;;134
 Matthias;Walter;DE - Hannover;HAFAS;HAF CCO CA Diamond;Projektleiter;;0
 Matthias;Wirtz;DE - Hannover;HAFAS;HAF CCO CA Diamond;Projektleiter;;0
+Max;Mustermann;DE - Hannover;HACON Functions;P&O;Mustermann;;
 Maximilian;Gerlach;DE - Hannover;HACON Business Administration;FinCon Controlling;Werkstudent;;0
-Maximilian;Henke;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;RISE;105
+Maximilian;Henke;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Softwareentwickler;;105
 Md Suaib;Islam;DE - Hannover;TPS;TPS Tech1 Platform, Deployment and Hosting;DevOps Engineer;;0
 Meike;Herden;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Scrum Master;;104
 Mel;Stielau;DE - Hannover;HACON Functions;IT Administration;IT System Administrator;;0
@@ -328,7 +333,8 @@ Mohamad Khalil;Roumiyeh;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Test Engineer;;1
 Mohsen;Rahmat Panah;DE - Hannover;TPS;TPS Tech1 CustomerCare;Testmanager;;139
 Moritz;Behr;DE - Hannover;HAFAS;HAF CTO PA Engine;Datenmanager;;0
 Moritz;Kistenfeger;DE - Hannover;HAFAS;HAF CTO PA Engine;Produktmanager;;0
-Morris;Timm;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Softwareentwickler;RISE;105
+Moritz;Liebau;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Werkstudent;;
+Morris;Timm;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Softwareentwickler;;105
 Mouid;Sakka;DE - Hannover;HAFAS;HAF CPO PA Salesplatform;Werkstudent;;0
 Muhammad Hammad Ul;Azeem;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Web Developer;;0
 Muhannad;Fakhouri;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Software Developer;;0
@@ -336,18 +342,18 @@ Munindra Nath;Chakravarty;DE - Hannover;TPS;TPS PLM Live;UI/UX-Designer;;138
 Nadia;Alameddine;DE - Hannover;HAFAS;HAF CTO H&O;Werkstudentin HAFAS Hosting & Operations;;0
 Nadia;Harabi;DE - Hannover;HAFAS;HAF CPO PA Clients;Werkstudierende;;0
 Nadja;Grütter;DE - Hannover;HAFAS;HAF CPO PA Clients WebApp;Web Application Developer;;0
-Nico;Decker;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;D&P;173
+Nico;Decker;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;;173
 Nicolas;Brüner;DE - Hannover;HACON Business Administration;FinCon Controlling; Analyst Financial Planning & Analysis;;0
 Nicole;Dettmer;DE - Hannover;HAFAS;HAF CPO PA Clients WebApp;Team Lead WEB App Development ;;0
 Nicole;Freund;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwicklerin;;0
-Nidhi;Khanna;DE - Hannover;TPS;TPS Tech2 R&D-Live QA;Test Managerin;;171
+Nidhi;Khanna;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Test Managerin;;104
 Nidhi;Nadig;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Werkstudentin;;0
 Niklas;Galonske;DE - Hannover;TPS;TPS Sales Logistics;Consulter;;0
 Niklas;Mach;DE - Hannover;HAFAS;HAF CCO CA Emerald;Projektleiter;;0
 Nikolai;Junker;DE - Hannover;TPS;TPS Sales Logistics;Projektleiter;;0
 Niloofar;Goudarzi Moghadam;DE - Hannover;HACON Business Administration;FinCon Controlling;Mitarbeiterin Controlling;;0
-Nils;Hein;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Softwareentwickler;;176
-Nils;Mucha;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;C++ Developer;Platform;172
+Nils;Hein;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Softwarearchitekt;;176
+Nils;Mucha;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;C++ Developer;;172
 Nina;Pengel;DE - Hannover;HACON Functions;IT Applications;Teamlead IT Applications;;0
 Norman;Offel;DE - Hannover;HAFAS;HAF CTO;Systemarchitekt;;0
 Odai;Alkhodary;DE - Hannover;HAFAS;HAF CPO QA;Automation Test Engineer;;0
@@ -355,15 +361,14 @@ Olena;Daichman;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;C++ Developer;;0
 Olga;Markova;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;Werkstudentin;;172
 Oliver;Gronert;DE - Hannover;HACON Functions;IT Administration;IT Engineer;;0
 Oliver;Hering;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
-Oliver;Jürgens;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Product Owner;;0
 Oliver;Künanz;DE - Hannover;TPS;TPS PLM Plan;Requirement Engineer;;144
 Oliver;Kutter;DE - Hannover;TPS;TPS Tech2 R&D-TRW;Softwareentwickler;;176
 Oliver;Luchtefeld;DE - Hannover;TPS;TPS Excellence;Leitung TPS Excellence;;103
 Oliver;Pfeiffer;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
-Orkun Bahri;Yikinc;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;Trains;169
-Pascal;Elster;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;C++ Developer;RISE;169
+Orkun Bahri;Yikinc;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;;169
+Pascal;Elster;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;C++ Developer;;169
 Patrick;Braun;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;C++ Developer;;0
-Patrick;Thurau;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Softwareentwickler;Platform;157
+Patrick;Thurau;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Softwareentwickler;;157
 Patrick;Wels;DE - Hannover;HAFAS;HAF CPO PA Clients;Technical Writer / UX Writer;;0
 Peter;Grumbkow;DE - Hannover;HAFAS;HAF CCO CA Diamond;Softwarearchitekt;;0
 Philip;Wobst;DE - Hannover;TPS;TPS Tech1 TPSI;Projektleitung Digitale Mobilitätsdaten & IT-Systeme;;0
@@ -371,12 +376,13 @@ Philipp;Horst;DE - Hannover;HAFAS;HAF CCO CA Sapphire;Head of Customer Area Sapp
 Philipp;Meister;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickler;;0
 Philipp;Tute-Kalkenings;DE - Hannover;HAFAS;HAF CPO PA Clients;Product Manager Mobile Apps;;0
 Philipp;Thunen;DE - Hannover;TPS;TPS Bid;Head of Bid Management;;145
-Phillip Arno;Veldten;DE - Hannover;HAFAS;HAF CPO PA Clients;Produktmanager;;0
+Phillip Arno;Veldten;DE - Hannover;HAFAS;HAF CSO Europe;Account Manager;;0
 Phillip;Walldorf;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
 Pia;Spies;DE - Hannover;HACON Functions;IT Applications;Werkstudent;;0
 Piet;Wellhausen;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Delivery Manager;;0
+Pranati;Nagaraju;DE - Hannover;HAFAS;HAF CCO CA Ruby;Werkstudentin;;
 Rainer;Arz;DE - Hannover;HAFAS;HAF CTO PA Engine;C/C++ software developer;;0
-Ralf;Haselhorst;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Softwareentwickler;RTCSIM;116
+Ralf;Haselhorst;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Softwareentwickler;;116
 Ralf;Meier;DE - Hannover;TPS;TPS Tech1 Production;Team Lead;;159
 Ralf;Oyen;DE - Hannover;TPS;TPS Tech1 Platform, Deployment and Hosting;DevOps Engineer;;0
 Ralf;Reinhardt;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Projektleiter;;0
@@ -385,19 +391,19 @@ Ralf;Steuerwald;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
 Rany;Ishak;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;Mobile Developer iOS;;0
 Reinhard;Hüttermann;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;C++ Developer;;0
 Rene;Keppler;DE - Hannover;TPS;TPS Sales Logistics;Assistent GV;;0
-Richard;Guercke;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;RTC;106
+Richard;Guercke;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwareentwickler;;106
 Richard;Stephanus;DE - Hannover;TPS;TPS Excellence;IT-Security Manager;;103
 Robert;Meyer;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Solution Architect;;0
 Robert;Möker;DE - Hannover;HACON Functions;IT Administration;IT System & Network Administrator;;0
 Robert;Weidlich;DE - Hannover;TPS;TPS PLM;TPS Expert;;138
 Robin;Giese;DE - Hannover;HAFAS;HAF CTO PA Engine;Datenmanager;;0
-Robin;Zimmeck;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;fachlich-techn. Entwicklungskoordinator;Infra;175
-Roland;Wagner;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;C++ Developer;Trains;163
+Robin;Zimmeck;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;fachlich-techn. Entwicklungskoordinator;;175
+Roland;Wagner;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev2;C++ Developer;;163
 Rolf;Gooßmann;DE - Hannover;HACON Management;TPS Techn.Advisor;Prokurist;;131
 Rolf Herbert;Pitters;DE - Hannover;HAFAS;HAF CCO CA Ruby;Technischer Projektleiter;;0
 Romain;Aureche;DE - Hannover;TPS;TPS Bid Documentation;Technischer Übersetzer;;154
 Rosemarie;Schilling;DE - Hannover;TPS;TPS Tech1 PM;Software-Trainerin;;132
-Saba;Jannat;DE - Hannover;TPS;TPS Tech2 R&D-Live QA;Requirement Engineer;;104
+Saba;Jannat;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Requirement Engineer;;104
 Saiprasad;Sutar;DE - Hannover;TPS;TPS Tech2 SMiP;System Engineer;;160
 Samira;Rausch;DE - Hannover;HACON Functions;P&O;P&O People Admin / Personalsachbearbeiterin;;0
 Sandra;Kempf;DE - Hannover;TPS;TPS PLM Live;Team Lead Product Lifecycle Manager;;137
@@ -406,26 +412,27 @@ Sascha;Bokelmann;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Web Developer;;0
 Sascha;Heinze;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;C++ Developer;;0
 Sascha;Lutzmann;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Software Developer;;0
 Schehat;Abdel Kader;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Werkstudent;;0
-Sebastian Andre;Lazar;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Softwarearchitekt;RISE;105
+Sebastian Andre;Lazar;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Softwarearchitekt;;105
 Sebastian;Fahnenschreiber;DE - Hannover;HAFAS;HAF CTO PA Engine;Product Owner Area Engine;;0
+Sebastian;Hüttermann;DE - Hannover;HAFAS;HAF CPO PA Clients WebApp;Web Application Developer;;
 Sebastian;Kaske;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Android Entwickler;;0
 Sebastian;Koch;DE - Hannover;HAFAS;HAF CTO PA Engine Tarif;C++ Developer;;0
 Sebastian;Kowalski;DE - Hannover;TPS;TPS Tech1 PM;Project manager;;132
 Sebastian;Müller;DE - Hannover;HAFAS;HAF CPO PA Salesplatform;Head of Product Area Salesplatform;;0
 Sebastian;Wittler;DE - Hannover;HAFAS;HAF CPO PA Clients Android;Software Developer;;0
-Sebastian;Zander;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;Infra;168
+Sebastian;Zander;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;;168
+Semra;Paqarizi;DE - Hannover;HACON Functions;P&O;Werkstudentin;;
 Sherin;Kuhls;DE - Hannover;HACON Functions;IT Applications;Salesforce Application Manager;;0
 Simon;Althoff;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
 Simon;Budde;DE - Hannover;TPS;TPS Tech1 SMiP;System Manager;;161
-Simon;Burandt;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Softwareentwickler;RTCSIM;113
-Simon;Rose;DE - Hannover;TPS;TPS Tech1 Production;DevOps / Application Engineer;;109
+Simon;Rose;DE - Hannover;TPS;TPS Tech1 Production;DevOps / Application Engineer;;166
 Sonja;Uphoff;DE - Hannover;TPS;TPS Tech2 SMiP;System Engineering TPS II;;176
 Stefan;Baxmann;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;Mobile Developer iOS;;0
 Stefan;Burmeister;DE - Hannover;TPS;TPS Tech1 Production;Software Developer;;115
 Stefan;Frauenknecht;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Webentwickler;;0
-Stefan;Gonzalez Marx;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;Schedule;172
+Stefan;Gonzalez Marx;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;;172
 Stefan;Kolm;DE - Hannover;TPS;TPS Tech1 R&D-Plan;Technical Project Lead;;162
-Stefan;Prasse;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;Trains;169
+Stefan;Prasse;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;Softwareentwickler;;169
 Stefan;Schinköthe;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
 Stefan;Weiß;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickler;;0
 Stefanie;Willems;DE - Hannover;TPS;TPS Tech2;Leitung TPS Tech Delivery 2;;110
@@ -440,10 +447,10 @@ Sven;Schröder;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickle
 Svenja Katharina;Kluß;DE - Hannover;HACON Functions;Marketing;Team Lead;;0
 Svenja;Schobel;DE - Hannover;HAFAS;HAF CPO PA Clients WebApp;Web Application Developer;;0
 Tesna;Joy;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Werkstudentin;;0
-Thomas;Albrecht;DE - Hannover;TPS;TPS Tech1 Production;Software Developer;Platform;116
+Thomas;Albrecht;DE - Hannover;TPS;TPS Tech1 Production;Software Developer;;116
 Thomas;Butz;DE - Hannover;TPS;TPS Tech2 SMiP;System Engineer;;149
 Thomas;Müller;DE - Hannover;HAFAS;HAF CTO PA Engine;Datenmanager;;0
-Thomas;Raddatz;DE - Hannover;TPS;TPS Tech1 Production;Test Automation;;119
+Thomas;Raddatz;DE - Hannover;TPS;TPS Tech1 R&D-Plan QA;Test Automation Architect;;119
 Thomas;Schwartz;DE - Hannover;HAFAS;HAF CTO PA Engine;Softwareentwickler;;0
 Thomas;Walker;DE - Hannover;TPS;TPS Sales Logistics;Consultant;;0
 Thomas;Wolf;DE - Hannover;HACON Management;HAFAS Management;Prokurist;;0
@@ -458,7 +465,7 @@ Tobias;Päsler;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;Team Lead;;0
 Tobias;Polzin;DE - Hannover;TPS;TPS Tech1 TPSI;Team Lead;;0
 Tobias;Schoon;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;C++ Developer;;0
 Torben Paul;Evers;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
-Torsten;Kupke;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;C++ Developer;Trains;158
+Torsten;Kupke;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev3;C++ Developer;;158
 Torsten;Wöbbeking;DE - Hannover;HAFAS;HAF CTO PA Engine;C/C++ software developer;;0
 Tri-Thong;Truong;DE - Hannover;HAFAS;HAF CPO PA Clients iOS;Mobile Developer iOS;;0
 Ute;Gabriel;DE - Hannover;TPS;TPS Tech1 TPSI Implementation;Softwareentwickler;;0
@@ -472,8 +479,9 @@ Viktor;Bittermann;DE - Hannover;HAFAS;HAF CCO CA Ruby;Projektleiter;;0
 Vincent;Riess;DE - Hannover;HAFAS;HAF CPO Design;Head of Design;;0
 Volker;Klahn;DE - Hannover;TPS;TPS PLM TRW;Projektleitung;;133
 Waldemar;Zimmermann;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
-Walid;Baaziz;DE - Hannover;TPS;TPS Tech2 R&D-Live QA;Testautomatisierer;;119
+Walid;Baaziz;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev2;Testautomatisierer;;119
 Werner-Lukas;Schäfer;DE - Hannover;TPS;TPS Tech1 R&D-Plan Dev1;Product Owner;;108
+Wiebke;Lenze;DE - Hannover;TPS;TPS PLM TRW;Requirement Engineer;;
 Wiebke;Trumann;DE - Hannover;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwicklerin;;0
 Wolfgang;Voigt;DE - Hannover;HAFAS;HAF CPO Design;UI/UX Designer;;0
 Wolfram;Fiekert;DE - Hannover;HAFAS;HAF CTO PA Engine;Expert Lead Algorithm;;0
@@ -481,13 +489,13 @@ Yannic;Siever;DE - Hannover;TPS;TPS Tech1 Production;DevOps / Application Engine
 Yasin;Özyan;DE - Hannover;HAFAS;HAF CCO CA Emerald;IT-Projektleiter;;0
 Yassin;Ayadi;DE - Hannover;HAFAS;HAF CPO QA;Werkstudent;;0
 Yogesh;Deshmukh;DE - Hannover;TPS;TPS Tech2 R&D-Live QA;Team Lead QA - TPS.live;;0
-Yuri;Vatis;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Teamleiter;;114
+Yuri;Vatis;DE - Hannover;TPS;TPS Tech2 R&D-Live Dev1;Teamleiter;;109
 Yusuf;Mandirali;DE - Hannover;HAFAS;HAF CTO PA Engine HSM;Softwareentwickler;;0
 Yvonne;Meyer;DE - Hannover;HACON Business Administration;Office Management;Mitarbeiterin Office Management;;0
 Aaron;Döhla;DE - München;HAFAS;CEO MaaS Bid Management;Teamlead;;0
 Christian;Schwingenschloegl;DE - München;HAFAS;HAF CTO PA Operator Business Suite;Product Manager Analytics;;0
 Devina;Pasta;DE - München;HACON Management;Managing Directors;SMO SW CEO;;0
-Geert;Vanbeveren;DE - München;HAFAS;CEO MaaS Sales;;;0
+Geert;Vanbeveren;DE - München;HAFAS;CEO MaaS Sales;Business Development (Lead);;0
 Henrik;Koberg;DE - München;HAFAS;HAF CPO;AI Manager;;0
 Jan;Helebrant;DE - München;HAFAS;HAF CPO PA Clients Munich;Product Owner TRM and Display;;0
 Martin;Schulze Südhoff;DE - München;HACON Management;HAFAS Management;CEO MaaS Segment;;0
@@ -501,19 +509,23 @@ Manu-Fleury;Nditije;FR - Paris;TPS;TPS France;Consulter;;0
 Maximilien;Sonnic;FR - Paris;TPS;TPS France;Consultant;;0
 Jnaneshwar Eknath;Zingade;IN - Pune;TPS;TPS Tech1 R&D-Plan;Dev Manager;;0
 Nishant;Gupta;IN - Pune;TPS;TPS Tech2 R&D-TRW;Software Developer;;0
-Sonal;Bannore;IN - Pune;TPS;TPS Tech2 R&D-Live;Project Manager R&D;;0
-Alessandro;Bufano;IT - Rome;TPS;TPS PLM CoCItaly;;;0
-Giuseppe;Matera;IT - Rome;TPS;TPS PLM CoCItaly;;;0
-Leonardo;Lamorgese;IT - Rome;TPS;TPS PLM CoCItaly;;;0
-Veronica;Dal Sasso;IT - Rome;TPS;TPS PLM CoCItaly;;;0
+Sonal;Bannore;IN - Pune;TPS;TPS Tech2 R&D-Live;Teamlead TPS.live Pune;;0
+Alessandro;Bufano;IT - Rome;TPS;TPS PLM CoCItaly;Product Development Team Lead;;0
+Giuseppe;Matera;IT - Rome;TPS;TPS PLM CoCItaly;Software Developer;;0
+Leonardo;Lamorgese;IT - Rome;TPS;TPS PLM CoCItaly;R&D Team Lead;;0
+Veronica;Dal Sasso;IT - Rome;TPS;TPS PLM CoCItaly;Machine Learning Engineer;;0
 Andre;Correa;PT - Aveiro;HAFAS;HAF CPO PA Salesplatform;Java Developer;;0
 Bruno Jorge;Pereira;PT - Aveiro;TPS;TPS Tech1 SW-Eng;C++ Developer;;0
-Cesar;Monteiro;PT - Aveiro;TPS;TPS Tech2 R&D-Live;C++ Entwickler;;0
+César;Monteiro;PT - Aveiro;TPS;TPS Tech2 R&D-Live;C++ Entwickler;;
+Daniel;Almeida;PT - Aveiro;TPS;TPS Bid;Bid Manager;;
 Diane;Carvalho;PT - Aveiro;TPS;TPS Tech2 R&D-Live QA;Test Manager;;0
 Filipa;Pires;PT - Aveiro;TPS;TPS Tech1 SW-Eng;Test Manager;;0
 Filipe;Fontes;PT - Aveiro;TPS;TPS Tech2 SMiP;Business Analyst;;0
-Hugo;Pereira;PT - Aveiro;HAFAS;HAF CTO PA Operator Business Suite;Softwareentwickler;;0
-Jan;Oosthuizen;PT - Aveiro;TPS;TPS Tech1 PM;Project manager;;0
-Mário;Cosme;PT - Aveiro;HAFAS;HAF CPO PA Clients iOS;iOS Developer;;0
+Hugo;Pereira;PT - Aveiro;HAFAS;HAF CTO PA Operator Business Suite;Software Developer;;0
+Jan;Oosthuizen;PT - Aveiro;TPS;TPS Tech1 PM;Project Manager;;0
+Mário;Cosme;PT - Aveiro;HAFAS;HAF CPO PA Clients iOS;Software Developer/Engineer;;0
+Paula;Dias;PT - Aveiro;HACON Functions;CEO MaaS Bid Management;Bid Manager;;
+Ricardo;Galiano;PT - Aveiro;HACON Business Administration;FinCon External;;;
 Rogerio;Gomes;PT - Aveiro;HACON Business Administration;Aveiro Office Management;;;0
-Vanessa;Silva;PT - Aveiro;TPS;TPS Tech2 SW-Eng;Scrum Master;;0
+Sergio;Capelo;PT - Aveiro;TPS;TPS Tech2 PM;Project manager;;
+Vanessa;Silva;PT - Aveiro;TPS;TPS Tech2 R&D-TRW;Scrum Master;;0

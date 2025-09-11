@@ -103,15 +103,16 @@ int MemberModel::restore(QList<Person*>*people)
 }
 
 
-SortFilterProxyModel::SortFilterProxyModel(QObject *parent) :  QSortFilterProxyModel(parent)
+SortFilterProxyModel::SortFilterProxyModel(QObject *parent) : QSortFilterProxyModel(parent)
 {
 
 }
 
+
 QVariant SortFilterProxyModel::data(const QModelIndex &index, int role) const
 {
-    auto mappedIndex = mapToSource( index );
-    return sourceModel()->data( mappedIndex, role );
+    auto mappedIndex = mapToSource(index);
+    return sourceModel()->data(mappedIndex, role);
 }
 
 
