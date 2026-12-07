@@ -369,8 +369,8 @@ void MainWindow::exportCsv()
         return;
     }
     QFile f(fileName);
-    f.open(QIODevice::WriteOnly);
-    if(!f.isOpen()) {
+    bool res = f.open(QIODevice::WriteOnly);
+    if(res == false) {
         msgBox.setText(QString("Could not open file: %1").arg(fileName));
         msgBox.setIcon(QMessageBox::Critical);
         return;

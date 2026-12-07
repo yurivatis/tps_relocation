@@ -28,7 +28,6 @@ private:
     int prevMajor_;
     int prevMinor_;
     bool compatible_;
-    int settingDisplayLastName_;
 
  public:
     virtual ~SqlInterface();

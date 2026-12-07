@@ -121,7 +121,7 @@ bool SortFilterProxyModel::filterAcceptsRow(int sourceRow,const QModelIndex &sou
     for(int i = 0; i < sourceModel()->columnCount(); i ++)
     {
         QModelIndex index = sourceModel()->index(sourceRow, i, sourceParent);
-        if(sourceModel()->data(index).toString().toLower().trimmed().contains(filterRegularExpression())) {
+        if(sourceModel()->data(index).toString().contains(filterRegularExpression())) {
             return true;
         }
     }
@@ -131,7 +131,9 @@ bool SortFilterProxyModel::filterAcceptsRow(int sourceRow,const QModelIndex &sou
 
 void SortFilterProxyModel::setSearch(const QString &val)
 {
-    QRegularExpression regExp(val);
+    // Treat the input as literal text and match case-insensitively
+    QRegularExpression regExp(QRegularExpression::escape(val.trimmed()),
+                              QRegularExpression::CaseInsensitiveOption);
     this->setFilterRegularExpression(regExp);
 }
 
