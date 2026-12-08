@@ -15,8 +15,8 @@ CONFIG+=qt release c++17
 MOC_DIR = moc/
 
 # Input
-HEADERS += *.h
-SOURCES += *.cpp
+HEADERS += $$files(inc/*.h)
+SOURCES += $$files(src/*.cpp)
 
 LIBS += -L./lib/.
 LIBS += -L./usr/lib/x86_64-linux-gnu/
